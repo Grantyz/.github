@@ -2,7 +2,7 @@
 
 **Proof-of-work rewards and trustless escrow for distributed work, on Stellar.**
 
-Millions of freelancers, open-source contributors and distributed teams struggle with late payments, payment disputes and proving their contribution history across platforms. Grantyz builds **BountyChain** to fix that.
+Millions of freelancers, open-source contributors and distributed teams struggle with late payments, payment disputes and proving their contribution history across platforms. Grantyz builds **BountyChain** to fix that problem.
 
 ### BountyChain
 
